@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "nl.example.betteranvils.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AnvilBlockMixin", "AnvilMenuMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
